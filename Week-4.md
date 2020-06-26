@@ -1,21 +1,3 @@
-## Hoisting
-Hoisting is a concept in Javascript that talks about Javascript helping you out a bit. For example, You can type
-```js
-start();
-
-function start() {
-  console.log('I still work ;D');
-}
-```
-This code isn't quite right, since you're calling a function that doesn't exist yet. Javascript will automatically make it
-```js
-function start() {
-  console.log('I still work ;D');
-}
-
-start();
-```
-
 ## Higher-order functions
 A higher-order function is a function that either accepts a function as an argument or returns a function. The easiest example of a function that accepts a function as an argument is
 ```js
