@@ -132,5 +132,18 @@ module.exports = {
 };
 ```
 
+# Github flow
+**Creating branches**
 
+When you create a branch in your project, you're creating an environment where you can do whatever you want. And it won't affect the master branch! This is handy because you can create branches to fix things or add things wihtout having to worry about breaking the master. It's a good practise to give your branches logic names like adding-likes or fixing-remember-password.
+
+************Adding commits************
+
+When you've created a branch it's time to add your code. Everytime you add, delete or edit a file you are making a commit, which means you should add a message. In this message you explain the changes you've made. This way you can go back in commit history to see where something was added and when something went wrong. It's also handy for other programmers to see what you've done and why. Opening pull request
+
+When you're opening up a pull request, people can look at your code to understand the general idea or help you with any errors. You can also ask for feedback.
+
+Merge
+
+Now that you've writen perfect code that has been checked it's time to add it to the masterbranch.
 
