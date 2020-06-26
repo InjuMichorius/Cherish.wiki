@@ -1,4 +1,4 @@
-Execution context is a concept in javascript that's about the enviroment space you're working in. When you're working in javascript, you can say it runs a command like
+The execution context is the enviroment in which the Javascript code is executed. When you're working in javascript, you can say it runs a command like
 ```js
 let window = new window();
 
