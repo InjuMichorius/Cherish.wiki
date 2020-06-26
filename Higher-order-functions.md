@@ -1,4 +1,3 @@
-## Higher-order functions
 A higher-order function is a function that either accepts a function as an argument or returns a function. The easiest example of a function that accepts a function as an argument is
 ```js
 document.addEventListener("click", start);
