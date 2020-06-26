@@ -14,6 +14,12 @@
 
 [Execution context](https://github.com/InjuMichorius/Cherish/wiki/Execution-context) 👁‍🗨
 
+# In class
+
+[Job stories](https://github.com/InjuMichorius/Cherish/wiki/Job-stories) 💼
+
 # Research
 
 [Articles](https://github.com/InjuMichorius/Cherish/wiki/Articles) 🖍
+
+prsnl rsrch 🕵️‍♂️
