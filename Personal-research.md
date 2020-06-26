@@ -84,3 +84,17 @@ Since im already learning a lot of new things, I was also wondering how to imple
 
 # Sliding form
 For the register/login page, I wanted to challenge myself and not go for the basic option. I wanted to try some css effects and also a bit of Javascript. I used [this video](https://www.youtube.com/watch?v=mUdo6w87rh4) to help create an awesome desktop version.
+
+# Git
+To link a file to your github repository, you first need to install Git. After you've succesfully installed Git, you need to initialize the file you're using. You can than add the files to some kind of qeue. It's a good idea to include a commit message. This allows you to see the history in github and documents the changes you've made. After this you can push the file to github.
+```cmd
+git init
+git add .
+git commit -m "This field contains a string about changes you've made"
+git status //optional
+git push
+```
+
+
+# Linter research
+You can use Linters to increase your code's quality and consistency. They can detect potential bugs or code that is difficult to maintain clean. It's also very usefull when working in a group, since everyone has to work the linter that tells you what is wrong or right.
