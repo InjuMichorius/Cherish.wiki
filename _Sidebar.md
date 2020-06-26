@@ -6,7 +6,7 @@
 
 🏋🏼‍♂️ [Hoisting](https://github.com/InjuMichorius/Cherish/wiki/Hoisting)
 
-🕴🏼 [Higher-order functions](https://github.com/InjuMichorius/Cherish/wiki/Higher-order-functions)
+ 🕴🏼 [Higher-order functions](https://github.com/InjuMichorius/Cherish/wiki/Higher-order-functions)
 
 ⛔️ [Closures](https://github.com/InjuMichorius/Cherish/wiki/Closures)
 
