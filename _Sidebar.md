@@ -20,8 +20,14 @@
 
 [Breakdowns](https://github.com/InjuMichorius/Cherish/wiki/Html,-CSS-and-Javascript-breakdowns) 🔎
 
+[Best practises](https://github.com/InjuMichorius/Cherish/wiki/Best-practises) ✔️
+
+[Code plan](https://github.com/InjuMichorius/Cherish/wiki/Code-plan) 🕶
+
+
+
 # Research
 
-[Articles](https://github.com/InjuMichorius/Cherish/wiki/Articles) 🖍
+[Articles](https://github.com/InjuMichorius/Cherish/wiki/Eloquent-Javascript) 🖍
 
-prsnl rsrch 🕵️‍♂️
+[Personal research](https://github.com/InjuMichorius/Cherish/wiki/Personal-research) 🕵️‍♂️
