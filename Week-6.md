@@ -1,28 +1,3 @@
-## Execution context
-Execution context is a concept in javascript that's about the enviroment space you're working in. When you're working in javascript, you can say it runs a command like
-```js
-let window = new window();
-
-console.log(window); //these commands both give the same output
-console.log(this);
-```
-We call this the global scope. The global scope can be divided in 3 'call stacks'. The This binding, variable environment and lexical environment. The lexical enviroment consists of 3 enviroments.
-
-1. {this here}Block scope
-2. Global scope <script>this here</script>
-3. Function scope: function test() {this here}
-
-Variable environment is a place where you create your variable. However the This keyword keyword can be refering to different execution contexts in different scopes. It's not always refering to the scope it is in.
-
-The global scope is the first layer in javascript. The next layer is called the function scope.The function scope also has 3 call stacks which are the same exept for the this keyword. If the function looks like this code this equals the scope the function is in, so window/global scope.
-```js
-<script>
-      function Fa() {this.x = 1}
-      Fa();
-      window.x; //1
-</script>
-```
-
 ## Using CSS custom properties
 To make my application more customizable I decided to use custom properties. This is how it works. First, you want to declare your variables.
 ```css
