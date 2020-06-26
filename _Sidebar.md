@@ -18,6 +18,8 @@
 
 [Job stories](https://github.com/InjuMichorius/Cherish/wiki/Job-stories) 💼
 
+[Workload](https://github.com/InjuMichorius/Cherish/wiki/Workload) ⌚️
+
 [Breakdowns](https://github.com/InjuMichorius/Cherish/wiki/Html,-CSS-and-Javascript-breakdowns) 🔎
 
 [Best practises](https://github.com/InjuMichorius/Cherish/wiki/Best-practises) ✔️
