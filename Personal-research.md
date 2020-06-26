@@ -97,4 +97,40 @@ git push
 
 
 # Linter research
-You can use Linters to increase your code's quality and consistency. They can detect potential bugs or code that is difficult to maintain clean. It's also very usefull when working in a group, since everyone has to work the linter that tells you what is wrong or right.
+A linter is a program that checks if you've written correct code. Some linters are configurable, which means you can choose what 'rules' it has. People use a linter to validate their code, but it can also be used in a team. This way you make sure everyone uses the same rules and styles.For example, you can install ESlint by typing npm install -g ESlint in your terminal. After you've done that, go to VScode and hold crtl + shift + p. Then choose create configuration. It will ask you a few questions and create a file called eslintrc.js.
+```js
+module.exports = {
+    "env": {
+        "browser": true,
+        "commonjs": true,
+        "es6": true,
+        "node": true
+    },
+    "extends": "eslint:recommended",
+    "parserOptions": {
+        "ecmaVersion": 2018,
+        "sourceType": "module"
+    },
+    "rules": {
+        "indent": [
+            "error",
+            "tab"
+        ],
+        "linebreak-style": [
+            "error",
+            "unix"
+        ],
+        "quotes": [
+            "error",
+            "single"
+        ],
+        "semi": [
+            "error",
+            "always"
+        ]
+    }
+};
+```
+
+
+
