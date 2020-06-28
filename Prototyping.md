@@ -7,3 +7,8 @@ function Person(first, last, age, eyecolor) {
   this.eyeColor = eyecolor;
 }
 ```
+
+## Bronnen
+* JavaScript Prototypes. (2019, 6 juli). w3schools. https://www.w3schools.com/js/js_object_prototypes.asp
+* Object.prototype. (2019, 23 maart). MDN-webdocumenten. https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
+* McGinnis, T. (2018, 4 oktober). A Beginner’s Guide to JavaScript’s Prototype - UI.dev. UI. https://ui.dev/beginners-guide-to-javascript-prototype/
