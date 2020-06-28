@@ -19,3 +19,8 @@ function start() {
 
 start();
 ```
+
+## Bronnen
+* Hoisting. (2019, 23 maart). MDN-webdocumenten. https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+* JavaScript | Hoisting. (2020, 8 januari). GeeksforGeeks. https://www.geeksforgeeks.org/javascript-hoisting/
+* JavaScript Hoisting. (2020, 8 augustus). w3schools. https://www.w3schools.com/js/js_hoisting.asp
