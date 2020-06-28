@@ -11,11 +11,6 @@ _encrypted _HTTP starts with HTTP**S**
 
 Machines connected to the Internet get an _IP address_, which is a number that can be used to send messages to that machine, and looks something like 149.210.142.219 or 2001:4860:4860::8888. 
 
-_Stukjes tekst van de website eloquentjavascript.net_
-[eloquentjavascript.net](https://eloquentjavascript.net/13_browser.html)
-
-[Bron](https://eloquentjavascript.net/13_browser.html)
-
 ## eloquent Javascript Chapter 14
 We call a data structure a tree when it has a branching structure, has no cycles (a node may not contain itself, directly or indirectly), and has a single, well-defined root. In the case of the DOM, document.documentElement serves as the root.
 
@@ -66,7 +61,6 @@ Given a string, createTextNode gives us a text node that we can insert into the 
 </script>
 ```
 
-[Bron](https://eloquentjavascript.net/14_dom.html)
 
 ## eloquent Javascript Chapter 15
 Some programs work with direct user input, such as mouse and keyboard actions. It comes in real time, and the program is expected to respond to it as it happens. To be able to react to keypresses, you would have to constantly read the key’s state so that you’d catch it before it’s released again.
@@ -148,4 +142,5 @@ fetch("example/data.txt").then(response => {
 });
 ```
 
-[Bron](https://eloquentjavascript.net/18_http.html)
+## Bron
+* Eloquent JavaScript. (2018, 4 december). eloquentjavascript. https://eloquentjavascript.net/
