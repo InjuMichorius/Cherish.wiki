@@ -112,7 +112,6 @@ Scrolling can be detected with the "scroll" event, and focus changes can be dete
   }
 </script>
 ```
-[Bron](https://eloquentjavascript.net/15_event.html)
 
 ## eloquent Javascript Chapter 18
 If you type eloquentjavascript.net/18_http.html into your browser’s address bar, the browser first look up the address of the server and tries to open a TCP connection to it. If the server exists and accepts the connection, the browser might send something like this:
