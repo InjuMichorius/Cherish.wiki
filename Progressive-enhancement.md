@@ -4,4 +4,5 @@ When you create a progressive enhanced application, it means you have a clear ba
 
 We should use progressive enhancement, because it's important everyone can use our applications. The internet is a place full of different users with different devices, so it is our job to make sure everyone is able to use the application properly.
 
-MY CODE EXAMPLE
+## My code
+![progressive](https://user-images.githubusercontent.com/64601659/85957149-3dfffa00-b98b-11ea-9942-f2d1f5e2a95d.jpg)
