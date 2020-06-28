@@ -21,3 +21,9 @@ The global scope is the first layer in javascript. The next layer is called the 
       window.x; //1
 </script>
 ```
+
+## Bronnen
+* 302 Found. (2018, 3 december). codeburst. https://codeburst.io/js-demystified-04-execution-context-97dea52c8ac6
+* freeCodeCamp.org. (2018, 22 november). JavaScript Foundations: Execution Context and Call Stack. YouTube. https://www.youtube.com/watch?v=jTGb4t31vCY
+* this. (2020, 2 juni). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+* Understanding JavaScript Execution Context By Examples. (2020, 30 januari). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-execution-context/
