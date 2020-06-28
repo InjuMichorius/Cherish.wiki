@@ -6,3 +6,4 @@ We should use progressive enhancement, because it's important everyone can use o
 
 ## My code
 ![progressive](https://user-images.githubusercontent.com/64601659/85957149-3dfffa00-b98b-11ea-9942-f2d1f5e2a95d.jpg)
+You can see the application is still useable with only html. I added some colors and different elements with CSS to increase user experience. I also made sure that the user can navigate to different pages. Once the Javascript loads in the navigation bar becomes a hamburger menu.
