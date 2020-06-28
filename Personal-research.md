@@ -156,4 +156,11 @@ Now that you've writen perfect code that has been checked it's time to add it to
 6. Wrap the body at 72 characters
 7. Use the body to explain what and why vs. how
 
-It is a good idea to type the most important changes in one sentence above and put details beneath it. Don't write too much text, rather make more commits to your project Make the first letter of the message capitalized Don't end the message with a dot. You only have 50 characters! Write the message as if you're giving command. Only the neccesary
+It is a good idea to type the most important changes in one sentence above and put details beneath it. Don't write too much text, rather make more commits to your project Make the first letter of the message capitalized Don't end the message with a dot. You only have 50 characters! Write the message as if you're giving command. Only the neccesary.
+
+## Bronnen
+* Traversy Media. (2019, 17 april). Sliding Sign In & Sign Up Form. YouTube. https://www.youtube.com/watch?v=mUdo6w87rh4
+* How To Create a Custom Checkbox and Radio Buttons. (2020, 28 juni). w3schools. https://www.w3schools.com/howto/howto_css_custom_checkbox.asp
+* How to add a browser tab icon (favicon) for a website? (2011, 3 februari). Stack Overflow. https://stackoverflow.com/questions/4888377/how-to-add-a-browser-tab-icon-favicon-for-a-website
+* CSS Variables - var() Function. (2017, 3 april). w3Schools. https://www.w3schools.com/css/css3_variables.asp
+* Colt Steele. (2019, 15 maart). The Only 2 CSS Properties You Should Animate *. YouTube. https://www.youtube.com/watch?v=N5EW4HnF6FU
