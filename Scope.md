@@ -18,3 +18,8 @@ function greeting(){
 
 greeting()
 ```
+
+## Bronnen
+* css tricks. (2019, 12 december). javascript scope closures. https://css-tricks.com/javascript-scope-closures/
+* JavaScript Scope. (2019, 1 februari). w3schools. https://www.w3schools.com/js/js_scope.asp
+* Pavlutin, D. (2020, 24 april). JavaScript Scope Explained in Simple Words. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/
