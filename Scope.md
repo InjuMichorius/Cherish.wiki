@@ -1,5 +1,5 @@
 A scope defines to what variables you have access to. In Javascript there are two kinds of scope.
-* Global scope: When code is not in a function or in curly brackets it is in the global scope. If you created a variable in global scope you can use that variable anywhere in your code even in functions. This is possible because of [closures](https://github.com/InjuMichorius/Cherish/wiki/Closures)).
+* Global scope: When code is not in a function or in curly brackets it is in the global scope. If you created a variable in global scope you can use that variable anywhere in your code even in functions. This is possible because of [closures](https://github.com/InjuMichorius/Cherish/wiki/Closures).
 ```js
 Const name = "Inju"
 
