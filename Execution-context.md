@@ -21,6 +21,29 @@ The global scope is the first layer in javascript. The next layer is called the 
       window.x; //1
 </script>
 ```
+### This
+This refers to the object that is executing the current function. So when a function is a method (a function in an object) this refers to the object. When this is in a function that is global scoped this refers to the window of the browser
+```js
+function showingThis(){
+    console.log(this)
+}
+
+showingThis();  
+
+// The console will show 'Window'
+```
+```js
+const showingThisObject = {
+    car: "red",
+    showThis(){
+        console.log(this)
+    }
+}
+
+showingThisObject.showThis();
+
+// the console.log will show the object
+```
 
 ## Bronnen
 * 302 Found. (2018, 3 december). codeburst. https://codeburst.io/js-demystified-04-execution-context-97dea52c8ac6
