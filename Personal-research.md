@@ -69,9 +69,15 @@ h1.title {
     color: var(--text-color, orange);
 }
 ```
-Note that this doesn't work on Internet Explorer, so a fallback is a good idea.
+Note that this doesn't work on Internet Explorer, so a fallback is a good idea. Using these CSS variables, you can also change them in javascript:
+```js
+window.addEventListener("load", e => {
+    root.style.setProperty("--menuButtonDisplay", "block");
+    root.style.setProperty("--lineDisplay", "block");
 
-[Bron](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+    ul.classList.toggle('nav-list')
+})
+```
 
 # Add a tab icon
 Since im already learning a lot of new things, I was also wondering how to implement a tab icon. Suprisingly this is the most easiest thing I've ever done in code. In the code below you can see I'm using the link element and I'm adding a href to the path of the image.
@@ -164,3 +170,4 @@ It is a good idea to type the most important changes in one sentence above and p
 * How to add a browser tab icon (favicon) for a website? (2011, 3 februari). Stack Overflow. https://stackoverflow.com/questions/4888377/how-to-add-a-browser-tab-icon-favicon-for-a-website
 * CSS Variables - var() Function. (2017, 3 april). w3Schools. https://www.w3schools.com/css/css3_variables.asp
 * Colt Steele. (2019, 15 maart). The Only 2 CSS Properties You Should Animate *. YouTube. https://www.youtube.com/watch?v=N5EW4HnF6FU
+* Chris Coyier, C. (2018, 12 september). Updating a css variable with Javascript. Css tricks. https://css-tricks.com/updating-a-css-variable-with-javascript/
